@@ -1,0 +1,6 @@
+[submodule "simple_wallet_api"]
+	path = simple_wallet_api
+	url = https://github.com/om1cael/simple_wallet_api
+[submodule "simple_wallet_notifications"]
+	path = simple_wallet_notifications
+	url = https://github.com/om1cael/simple_wallet_notifications
